@@ -1,0 +1,14 @@
+{
+  "n_entities": 400,
+  "flag_delta": 1.5,
+  "recall_blind_tau2": 0.975,
+  "recall_blind_tau4": 0.52,
+  "recall_keyed_tau4": 0.995,
+  "fa_blind_tau0.5": 0.56,
+  "fa_keyed_tau0.5": 0.655,
+  "mems_blind_tau2": 1.515,
+  "mems_keyed_tau2": 2.035,
+  "tau_half_recall_blind": 4.25,
+  "ref_recall": 0.995,
+  "ref_false_alarm": 0.0
+}
